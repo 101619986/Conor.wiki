@@ -1,2 +1,0 @@
-Welcome to the Conor wiki!
-fhwwfhfwiwifhiwhfiwhfihwfhwfewffwhfwhfhwfh
