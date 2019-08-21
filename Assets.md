@@ -1,5 +1,3 @@
 # Assets
-List of assets
-
 
 * 
