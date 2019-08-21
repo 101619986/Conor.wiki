@@ -1,8 +1,5 @@
 # Assets
 
-## Sound Effects
-* Explosion sound effect
-
 ## Images
 * Battleship game board
 * Carrier ship
@@ -10,3 +7,6 @@
 * Destroyer ship
 * Submarine
 * Patrol Boat
+
+## Sound Effects
+* Explosion sound effect
