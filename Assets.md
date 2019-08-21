@@ -1,4 +1,5 @@
 # Assets
+A list of images and audio files that will be needed
 
 ## Images
 * Battleship game board
