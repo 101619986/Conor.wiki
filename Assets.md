@@ -13,3 +13,4 @@ A list of images and audio files that will be needed
 
 ## Sound Effects
 * Explosion sound effect
+* Splash sound effect 
