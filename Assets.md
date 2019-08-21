@@ -12,5 +12,5 @@ A list of images and audio files that will be needed
 * 'X' to mark which guesses have been made
 
 ## Sound Effects
-* Explosion sound effect
-* Splash sound effect 
+* Explosion sound effect when hitting a ship
+* Splash sound effect when missing
